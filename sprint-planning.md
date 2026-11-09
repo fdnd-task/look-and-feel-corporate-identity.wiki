@@ -22,4 +22,4 @@ Voeg de feedback van de opdrachtgever en nieuwe taken en ideeën toe aan je eige
 
 Teken daarna gezamenlijk met de mentor op het whiteboard een sitemap van de hele website en wireframes van de pagina's die je wil gaan maken.
 
-Kijk bij de workshop [prototyping van sprint 2](https://github.com/fdnd-task/the-client-website/blob/main/docs/prototyping.md) hoe je een nette sitemap en wireframes schetst.
+Kijk bij de workshop [prototyping van sprint 2](https://github.com/fdnd-task/the-client-website/wiki/prototyping) hoe je een nette sitemap en wireframes schetst.
