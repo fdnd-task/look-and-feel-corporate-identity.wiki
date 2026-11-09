@@ -13,14 +13,14 @@ body {
 }
 ```
 
-## Aanpak
+### Aanpak
 
 Eerst ga je websites analyseren om te leren hoe websites typografie toepassen. 
 Daarna ga je zelf een font maken en in CSS gebruiken. 
 Tot slot ga je oefenen met verschillende CSS units. 
 
 
-# Typografie en CSS properties
+## Typografie en CSS properties
 
 “Web Design is 95% typography”
 
@@ -48,7 +48,7 @@ body {
 
 CSS heeft veel meer mogelijkheden om teksten goed leesbaar te maken, zoals `line-height`, `word-break`, `word-spacing`, `letter-spacing` en `hyphens`. 
 
-## Opdracht
+### Opdracht
 
 Onderzoek bij de [artikelpagina van de Correspondent](https://decorrespondent.nl/15628/alarm-slaan-of-beter-bewijs-zoeken-de-wetenschappelijke-strijd-achter-kantelpunten-in-het-klimaat/babb3b1e-e017-0dcf-24e7-044ff58251d1) en een [artikel van Pixel Ambacht](https://pixelambacht.nl/2021/optical-size-hidden-superpower/) de *properties* en *values* die de websites gebruiken voor goed leesbare teksten.
 
@@ -59,13 +59,13 @@ Schrijf op het whiteboard per website de
 - Breedte van het tekst element op verschillende viewport sizes
 - Andere interessante CSS properties voor typografie
 
-## Bronnen
+### Bronnen
 
 - [Fundamental text and font styling - MDN](https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text/Fundamentals)
 - [Font properties en shorthand](https://css-tricks.com/almanac/properties/f/font/)
 
 <!--
-# Micro- en macro-typografie (advanced)
+## Micro- en macro-typografie (advanced)
 
 In typografie is er onderscheid tussen micro- en macro-typografie. Micro-typografie gaat over de details, zoals letters, spatiëring, _kerning_ en woordspatiëring.
 Macro-typografie is meer gericht op het font en de layout.
@@ -85,14 +85,14 @@ Bijna al deze typografische settings kun je met CSS (en HTML) aanpassen.
 > 
 > [Web Design is 95% Typography](https://ia.net/topics/the-web-is-all-about-typography-period) - Ia.net
 
-## Opdracht
+### Opdracht
 
 Lees het artikel “Web Design is 95% Typography” en onderzoek met welke CSS properties je micro- en macro-typografie kan toepassen. 
 Gebruik hiervoor de lijst op CSS Reference *Typography properties* en *Wrapping and breaking text* van MDN.
 
 Hou in je Learning Journal bij wat je hebt onderzocht en uitgeprobeerd. 
 
-## Bronnen
+### Bronnen
 
 - [Web Design is 95% Typography](https://ia.net/topics/the-web-is-all-about-typography-period)
 - [Typography properties - CSS Reference](https://cssreference.io/typography)
@@ -100,7 +100,7 @@ Hou in je Learning Journal bij wat je hebt onderzocht en uitgeprobeerd.
 -->
 
 
-# Hoe lezen we?
+## Hoe lezen we?
 
 Lezen is een complex process. Als we lezen, hebben we intuïtief de indruk dat onze ogen over de regels glijden. Maar dat is niet het geval.  Onze ogen maken sprongetjes die over de tekst gaan. 
 
@@ -115,37 +115,37 @@ Fixatiepunten vereisen goede letterafstanden, woordspaties, regelbegin, en -leng
 
 <!-- Vrij naar Ton Bolder, uit Typografie, uitgangspunten, richtlijnen en techniek, blz 127 & 128 -->
 
-## Oogsprongen over letters of woorden
+### Oogsprongen over letters of woorden
 Terwijl onze ogen over de tekst bewegen, maken onze ogen een reeks heen en weer bewegingen die saccades worden genoemd, of sprongetjes over een regel tekst. Soms is het een groot sprongetje, soms is het een klein sprongetje.
 
 ![](leesbaarheid-oogsprongen.png)<br>
 
 
-## Fixaties 
+### Fixaties 
 Tussen oogsprongen stoppen onze ogen voor een fractie van een seconde in wat een fixatie wordt genoemd. Tijdens deze korte pauze zien we een paar tekens duidelijk, terwijl de rest van de tekst vervaagt.
 
 ![](leesbaarheid-fixatiepunten.png)<br>
 
 
-## Regelsprongen
+### Regelsprongen
 De ogen springen aan het eind van een regel naar het begin van de volgende. Een goede regellengte, regelafstand en duidelijk begin van een regel zorgt voor goede leesbaarheid. 
 
 ![](leesbaarheid-regelsprongen.png)<br>
 
 
-## Tips voor leesbare typografie
+### Tips voor leesbare typografie
 - Gebruik geen `text-transform: uppercase`; met allemaal hoofdletters hebben je ogen geen fixatiepunten
 - Gebruik altijd een `text-align: left`; dan is het begin van de regels makkelijk te 'vinden', met gecentreerde teksten begint elke regel op een andere plek, wat de regelsprongen van de ogen moeilijker maakt
 - Gebruik altijd genoeg `line-height`; dat maakt de regelsprong makkelijker. Als je witte tekst op een donkere achtergrond hebt, is het verstandig om meer `line-height` te gebruiken dan `1.4`
 - Gebruik geen `text-align: justify`; dat ziet er aan de randen van een tekst misschien mooi uit, maar tusen de woorden zitten verschillende ruimtes wat de oogsprongen moeilijker maakt
 
-## Bronnen 
+### Bronnen 
 [How We Read by Jason Santa Maria](https://alistapart.com/article/how-we-read/)
 
 
 
 
-# Font-family en lettertypes
+## Font-family en lettertypes
 
 Met de *property* `font-family` kan je de browser 'vertellen' welke fonts je wilt gebruiken, via een _font stack_. Dat ziet er zo uit: 
 
@@ -161,20 +161,20 @@ Dit wordt de *font stack* genoemd, en hiermee zorg je ervoor dat de website alti
 
 Er bestaan verschillende soorten generieke font-families, zoals `serif`, `sans-serif` en `monospace`. Zorg ervoor dat je bij de font-family altijd een generieke font-family meegeeft, zodat de browser als fallback een passend font gebruikt en niet de *browser default* gebruikt (meestal *Times New Roman*).
 
-## Schreef en schreefloze lettertypes
+### Schreef en schreefloze lettertypes
 
 'Serif' of schreef-letters hebben kleine uitsteeksels aan de stokken en staarten. Die zorgen ervoor dat letters beter van elkaar te onderscheiden zijn, en dus beter leesbaar zijn. Zo wordt de leesbaarheid van een tekst verbeterd. Dit was vooral van belang toen de drukpersen nog niet zo goed waren. 'Sans-serif' of schreefloze-letters hebben geen schreef.
 ![](serif-sans-serif.jpg) 
 *Het verschil tussen schreef (Serif) en schreef-loze (Sans-Serif) lettertypes.*
 
-## Monospace lettertypes
+### Monospace lettertypes
 
 `Monospace` letters zijn allemaal even breed. Voordeel hiervan is dat ze goed uitlijnen. Dit kan je daarom goed gebruiken voor het presenteren van getallen. (Voor getallen kun je ook `font-variant-numeric` gebruiken, als je lettertype dit ondersteunt.)
 
 ![](monospaced.png) 
 *Monospaced letters zijn allemaal even breed.*
 
-## Fonts laden
+### Fonts laden
 
 Het is mogelijk om voor jouw website een extern font in te laden. 
 Hiervoor gebruik je `@font-face`. 
@@ -193,7 +193,7 @@ body {
 
 Op deze manier kan je lettertypes gebruiken die niet standaard in een browser aanwezig zijn. 
 
-## Opdracht
+### Opdracht
 
 Voor deze opdracht ga je zelf een font maken en gebruiken in CSS.
 Maak je eigen _pixel font_ met de online tool https://config.aresluna.org
@@ -210,7 +210,7 @@ Download het font als OTF font in een folder. Gebruik `@font-face` om het font t
 - Marcin Wichary, Director of Design van Figma, laat zien hoe vet pixel fonts zijn: [In defense of an old pixel](https://www.youtube.com/watch?app=desktop&v=SDI8ubVZi7w)
 
 
-# CSS Units
+## CSS Units
 
 In CSS bestaan er heel veel *units* die je kan gebruiken. 
 
@@ -224,7 +224,7 @@ In oorsprong is het de breedte van de hoofdletter “M” van het lettertype.
 De EM is een 'relative unit', het is afhankelijk van het font, de font-size en de DPI settings. 
 Het wordt vaak gebruikt voor de `font-size` en regellengte, omdat je in verhouding tot het font de typografische waardes kan bepalen. 
 
-## Opdracht
+### Opdracht
 
 Om te leren wat je zoal kan doen met al die verschillende CSS units ga je de lengte van een zin op verschillende manieren bouwen. 
 
@@ -261,7 +261,7 @@ Gebruik verschillende CSS units om ervoor te zorgen dat de regellengte van een z
 Tot slot ga je leren hoe je op basis van de regellengte een responsive layout kan ontwerpen en bouwen. 
 
 
-# Responsive layout
+## Responsive layout
 Responsive desing op bais van regellengt met EM
 Wat is beter, pizels of em?
 Uitdaging: Grid layout responsive zonder medie queries
