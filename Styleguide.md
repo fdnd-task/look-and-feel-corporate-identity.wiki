@@ -101,7 +101,7 @@ Slechts één teamlid forkt de repo [Look and Feel - Styleguide](https://github.
 
 Nu kunnen alle teamleden samenwerken op die repository, door deze allemaal te _Clonen_ (downloaden). Alle teamleden kunnen nu op hun eigen computer onderdelen van de website coderen, en hun aanpassingen en wijzigingen committen en pushen naar jullie gezamenlijke repository.
 
-Omdat het maken en beheren van een gezamenlijke stylesheet een teamopdracht is, zullen jullie ook goede afspraken moeten maken en bedenken hoe je hier samen aan gaat werken. Vul gezamenlijk een [teamcanvas](https://github.com/fdnd-task/your-tribe-squad-page/blob/main/docs/team-canvas.md) in en bewaar deze in de styleguide repo.
+Omdat het maken en beheren van een gezamenlijke stylesheet een teamopdracht is, zullen jullie ook goede afspraken moeten maken en bedenken hoe je hier samen aan gaat werken. Vul gezamenlijk een [teamcanvas](https://github.com/fdnd-task/your-tribe-squad-page/wiki/team-canvas) in en bewaar deze in de styleguide repo.
 
 #### Instructies Stylesheet
 1. Hernoem het [CSS file `styleguide.css`](https://github.com/fdnd-task/look-and-feel-styleguide/blob/main/styleguide.css) naar jullie opdrachtgever (bijvoorbeeld `styleguide-ad-connect.css`, `styleguide-buurtcampuskrant.css`, `styleguide-milledoni.css`, `styleguide-smarter-cities.css`, `styleguide-embassy-free-mind.css` of `styleguide-snappthis.css`), en pas de [link erheen](https://github.com/fdnd-task/look-and-feel-styleguide/blob/main/index.html#L8) aan. Hier gaan jullie de CSS schrijven voor de huisstijl. Een begin van de HTML staat al klaar, maar dit mag je natuurlijk helemaal naar wens aanpassen en uitbreiden.
