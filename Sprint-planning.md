@@ -1,12 +1,12 @@
 Je begint een project altijd met een Sprint planning, dan weet je wat je de komende weken gaat doen en wat er van je wordt verwacht.
 
-## Aanpak
+### Aanpak
 
 Deze sprint ga je verder met de opdracht en ga je de feedback verwerken.
 
 Eerst ga je de opdracht van Sprint 4 plannen. Daarna ga je met de studenten die dezelfde opdrachtgever hebben de Sprint Review van Sprint 3 bespreken. 
 
-# 1. Sprint 4 plannen
+## 1. Sprint 4 plannen
 
 Fork en Clone deze leertaak en koppel het Project Board uit de vorige sprint aan de nieuwe repository. Zet je issues in je nieuwe repo aan en voeg de issues uit de vorige sprint toe aan je nieuwe repo.
 
@@ -14,12 +14,20 @@ Bekijk het programma van Sprint 4 en neem de belangrijke momenten en opdrachten 
 
 Schrijf elke sprint nieuwe code, ook al blijven onderdelen van de website hetzelfde. Dit is even wat werk, maar zo leer je beter coderen en nettere code schrijven.
 
-# 2. Sprint Review bespreken
+## 2. Sprint Review bespreken
 
-Bespreek met de studenten die dezelfde opdrachtgever hebben én de mentor  de Sprint Review van Sprint 3.
-Bekijk en bespreek het door jullie gemaakte werk.
+Bespreek met de studenten die dezelfde opdrachtgever hebben én de mentor de Sprint Review van Sprint 3.
+Bekijk en bespreek het door jullie gemaakte werk. 
 Voeg de feedback van de opdrachtgever en nieuwe taken en ideeën toe aan je eigen project board.
+
+### Sitemap
 
 Teken daarna gezamenlijk met de mentor op het whiteboard een sitemap van de hele website en wireframes van de pagina's die je wil gaan maken.
 
 Kijk bij de workshop [prototyping van sprint 2](https://github.com/fdnd-task/the-client-website/wiki/prototyping) hoe je een nette sitemap en wireframes schetst.
+
+### Feedback assessment bespreken
+
+Bespreek met een mentor de feedback die je hebt gekregen tijdens het assessment (_goede punten_ en _verbeterpunten_). En maak een plan van aanpak hoe je je werkwijze kan verbeteren.  
+
+
