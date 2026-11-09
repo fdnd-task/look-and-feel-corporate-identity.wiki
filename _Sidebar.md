@@ -2,7 +2,7 @@
 - [Sprint planning](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki/sprint-planning)
 - [Styleguide](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki/styleguide)
 - [Stylesheet](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki/stylesheet)
-- [Code/Design review - Stylesheet](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki/code-design-review-stylesheet)
+- [Code & Design review - Stylesheet](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki/code-&-design-review-stylesheet)
 - [Typografie en leesbaarheid](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki/typografie-en-leesbaarheid)
 - [Formulieren](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki/formulieren)
 - [Code/Design review - Huisstijl toepassen](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki/code-design-review-huisstijl-toepassen)
