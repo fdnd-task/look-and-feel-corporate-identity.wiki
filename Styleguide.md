@@ -117,4 +117,4 @@ Omdat het maken en beheren van een gezamenlijke stylesheet een teamopdracht is, 
 
 Voorbeelden van Styleguides:
 - [Decathlon Design System](https://zeroheight.com/726f8c765/p/227af1-decathlon-design-system?bypass_suspicious=true) 
-- [Familysearch Styleguide](https://www.familysearch.org/frontier/styleguide/)
+<!-- - [Familysearch Styleguide](https://www.familysearch.org/frontier/styleguide/) -->
