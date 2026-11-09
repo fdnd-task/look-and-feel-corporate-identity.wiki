@@ -118,19 +118,21 @@ Fixatiepunten vereisen goede letterafstanden, woordspaties, regelbegin, en -leng
 ### Oogsprongen over letters of woorden
 Terwijl onze ogen over de tekst bewegen, maken onze ogen een reeks heen en weer bewegingen die saccades worden genoemd, of sprongetjes over een regel tekst. Soms is het een groot sprongetje, soms is het een klein sprongetje.
 
-![](leesbaarheid-oogsprongen.png)<br>
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/daaa1b71-e39e-4d7a-9363-b8a669fb0f2f" />   
+
 
 
 ### Fixaties 
 Tussen oogsprongen stoppen onze ogen voor een fractie van een seconde in wat een fixatie wordt genoemd. Tijdens deze korte pauze zien we een paar tekens duidelijk, terwijl de rest van de tekst vervaagt.
 
-![](leesbaarheid-fixatiepunten.png)<br>
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/05a90315-0148-43be-ada0-e1936fd456b7" />   
+
 
 
 ### Regelsprongen
 De ogen springen aan het eind van een regel naar het begin van de volgende. Een goede regellengte, regelafstand en duidelijk begin van een regel zorgt voor goede leesbaarheid. 
 
-![](leesbaarheid-regelsprongen.png)<br>
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/167eeb99-98d3-428d-9cda-b86c678b1626" />   
 
 
 ### Tips voor leesbare typografie
@@ -164,15 +166,19 @@ Er bestaan verschillende soorten generieke font-families, zoals `serif`, `sans-s
 ### Schreef en schreefloze lettertypes
 
 'Serif' of schreef-letters hebben kleine uitsteeksels aan de stokken en staarten. Die zorgen ervoor dat letters beter van elkaar te onderscheiden zijn, en dus beter leesbaar zijn. Zo wordt de leesbaarheid van een tekst verbeterd. Dit was vooral van belang toen de drukpersen nog niet zo goed waren. 'Sans-serif' of schreefloze-letters hebben geen schreef.
-![](serif-sans-serif.jpg) 
-*Het verschil tussen schreef (Serif) en schreef-loze (Sans-Serif) lettertypes.*
+
+Het verschil tussen schreef (Serif) en schreef-loze (Sans-Serif) lettertypes:
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/e37740fa-6224-4f2e-87a5-fd2dec06faf2" />   
+
 
 ### Monospace lettertypes
 
 `Monospace` letters zijn allemaal even breed. Voordeel hiervan is dat ze goed uitlijnen. Dit kan je daarom goed gebruiken voor het presenteren van getallen. (Voor getallen kun je ook `font-variant-numeric` gebruiken, als je lettertype dit ondersteunt.)
 
-![](monospaced.png) 
-*Monospaced letters zijn allemaal even breed.*
+Monospaced letters zijn allemaal even breed:
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/133c3333-f513-4a92-ade2-20d47ec8c1b6" />
+
+
 
 ### Fonts laden
 
