@@ -5,6 +5,6 @@
 - [Code & Design review - Stylesheet](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki/code-&-design-review-stylesheet)
 - [Typografie en leesbaarheid](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki/typografie-en-leesbaarheid)
 - [Formulieren](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki/formulieren)
-- [Code/Design review - Huisstijl toepassen](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki/code-design-review-huisstijl-toepassen)
+- [Code & Design review - Huisstijl toepassen](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki/code-&-design-review-huisstijl-toepassen)
 - [Layout en compositie](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki/layout-en-compositie)
 - [Wrap up](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki/wrap-up)
