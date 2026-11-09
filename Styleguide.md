@@ -116,5 +116,5 @@ Omdat het maken en beheren van een gezamenlijke stylesheet een teamopdracht is, 
 - [Interface Inventory](https://bradfrost.com/blog/post/interface-inventory/)
 
 Voorbeelden van Styleguides:
-- [Decathlon Design System](https://www.decathlon.design/726f8c765/p/75e137-digital-overview) 
+- [Decathlon Design System](https://zeroheight.com/726f8c765/p/227af1-decathlon-design-system?bypass_suspicious=true) 
 - [Familysearch Styleguide](https://www.familysearch.org/frontier/styleguide/)
