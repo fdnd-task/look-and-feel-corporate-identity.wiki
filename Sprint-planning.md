@@ -26,6 +26,8 @@ Teken daarna gezamenlijk met de mentor op het whiteboard een sitemap van de hele
 
 Kijk bij de workshop [prototyping van sprint 2](https://github.com/fdnd-task/the-client-website/wiki/prototyping) hoe je een nette sitemap en wireframes schetst.
 
+Maak daarna een issue aan met de pagina die je wil gaan maken en voeg de wireframe toe. In dit issue ga je alles bijhouden wat je gaat ontwerpen, bouwen en testen, zoals een breakdown schets en de code commits die bij de pagina horen. 
+
 ### Feedback assessment bespreken
 
 Bespreek met een mentor de feedback die je hebt gekregen tijdens het assessment (_goede punten_ en _verbeterpunten_). En maak een plan van aanpak hoe je je werkwijze kan verbeteren.  
