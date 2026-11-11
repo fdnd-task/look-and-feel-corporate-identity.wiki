@@ -2,33 +2,33 @@ Je hebt na de Sprint Planning in Figma een styleguide gemaakt en een gezamenlijk
 
 Vandaag ga je leren hoe je een gestructureerd CSS file kan maken met  _classes_ en _Custom Properties_. 
 
-## Aanpak
+### Aanpak
 
 Eerst ga je analyseren wat voor CSS strategie grote websites gebruiken. Daarna ga je met behulp van Custom Properties jullie gezamenlijke stylesheet structuren. Tot slot ga je het gezamenlijke stylesheet inladen en leren hoe je de styles kan toepassen op je project. 
 
 
-# CSS strategie
+## CSS strategie
 Naarmate er meer CSS in je project komt, bijvoorbeeld als je gaat samenwerken aan een project, wordt het steeds belangrijker om een CSS strategie (met elkaar) te bepalen.
 
-## Opdracht
+### Opdracht
 
 ![](CSS-strategie.png)
 *Met behulp van de Devtools kun je onderzoeken wat de CSS strategie van een website is.*
 
 Onderzoek op 3 verschillende websites hoe CSS is toegepast voor een `h2` en `button` element, met onderstaande vragen.
 
-### Beantwoord deze vragen op het whiteboard:
+#### Beantwoord deze vragen op het whiteboard:
 - Welke element-selectoren en class-selectoren zijn gebruikt?
 - Welke properties staan er in welke selectoren?
 - Wat valt op aan de naamgeving van classes en eventuele custom properties?
 
-### Onderzoek deze websites:  
+#### Onderzoek deze websites:  
 - https://css-tricks.com/  
 - https://www.smashingmagazine.com/  
 - https://fdnd.nl/
 
 
-# Custom Properties
+## Custom Properties
 Met Custom Properties kun je zelf een CSS `property` bedenken, daar een `value` in bewaren, en die op meerdere plekken gebruiken. Hiermee zorg je voor _DRY code_, wat de code beter leesbaar, makkelijker onderhoudbaar en sneller maakt. Dit is vooral fijn voor developers.
 
 ```css
@@ -122,7 +122,7 @@ En deze CSS:
 
 Speel hier maar eens mee in bijvoorbeeld een CodePen of je Learning Journal.
 
-## Opdracht
+### Opdracht
 
 Jullie hebben een gezamenlijke stylesheet gemaakt met de styling voor de kleuren, typografie en formulier elementen. 
 
@@ -131,14 +131,14 @@ Bekijk welke elementen in de gezamenlijke stylesheet geschreven kunnen worden me
 Bespreek met een mentor de custom properties, classnames en code conventies die jullie hebben toegepast. 
 Schets het 'ontwerp' van jullie stylesheet op het whiteboard en noteer zo nodig aanpassingen over bijvoorbeeld classnames en code conventies.
 
-### Bronnen
+#### Bronnen
 
 - [Using CSS custom properties (variables)](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
 - [CSS Custom Properties Guide](https://css-tricks.com/a-complete-guide-to-custom-properties/)
 
 <!-- - [Breaking CSS Custom Properties out of :root Might Be a Good Idea](https://css-tricks.com/breaking-css-custom-properties-out-of-root-might-be-a-good-idea/) -->
 
-## Opdracht Light & Dark mode (advanced)
+### Opdracht Light & Dark mode (advanced)
 Als je al ervaring hebt met custom properties kun je proberen een Light & Dark mode te maken. 
 Een Light & Dark mode op de website helpt gebruikers om de website beter te kunnen bekijken in verschillende omstandigheden.
 
@@ -149,7 +149,7 @@ Custom properties kunnen hierbij helpen om onnodige herhaling van bijvoorbeeld C
 - Voor nog meer tips en tricks kun je het artikel [CSS color-scheme-dependent colors with light-dark()](https://web.dev/articles/light-dark) lezen
 - CodePen voorbeeld van Sanne: https://codepen.io/shooft/pen/wBGajQZ
 
-# CSS inladen
+## CSS inladen
 Nu je met je team een [gezamenlijke stylesheet hebt gemaakt](https://github.com/fdnd-task/look-and-feel-corporate-identity/blob/main/docs/styleguide.md#instructies-stylesheet) (en deze live hebt gezet via GitHub Pages), kan je deze gebruiken in jouw eigen project. 
 Voeg deze toe aan de `<head>` van je eigen HTML document in jouw project (en pas de juiste link aan). 
 Dan heb je dus twee CSS files gelinkt, wat er zo uit ziet:
@@ -159,7 +159,7 @@ Dan heb je dus twee CSS files gelinkt, wat er zo uit ziet:
 <link rel="stylesheet" href="style.css">
 ```
 
-## CSS principes
+### CSS principes
 Maar welke styling wordt nu uitgevoerd als je `classes` gebruikt uit de huisstijl en uit je eigen stylesheet?
 
 ```html
@@ -171,12 +171,12 @@ De _Cascade_ betekent dat de volgorde van de CSS bepalend is voor welke style wo
 _Specificity_ betekent dat een browser bepaalt welke styling het meest belangrijk is.
 _Inheritance_ betekent dat (sommige) styles worden doorgegeven van _parent_ aan geneste-elementen.
 
-## Cascade
+### Cascade
 "Cascade" betekent letterlijk "waterval".  
 Hiermee wordt bedoeld dat, als er meerdere stijlen van toepassing zijn op een element, de volgorde bepaalt hoe styles worden toegepast.
 Het idee is dat stijlen in een bepaalde volgorde "vallen", en dat bepaalt welke stijl het laatste is en dus wordt uitgevoerd.
 
-## Specificity
+### Specificity
 Browsers berekenen welke style het belangrijkst is en wordt uitgevoerd.   
 Een element selector is het minst specifiek en krijgt een _weight_ van `0 0 0 1`.   
 Een class selector krijgt `0 0 1 0`.   
@@ -216,7 +216,7 @@ De _weight_ van de class selector is `0 0 1 0`, de _weight_ van de gecombineerde
 💪🏼 In de voorbeeld stylesheet, die jullie geforkt hebben, staat `@layer`. Wist je dat je hiermee invloed kunt uitoefenen op de volgorde van de cascade? [Lees meer over Cascade Layers](https://css-tricks.com/css-cascade-layers/).
 
 
-## Opdracht
+### Opdracht
 Voor deze opdracht ga je spelen met de CSS principes _Cascade_ en _Specificity_ om te leren hoe dat werkt. 
 Je gaat 4 experimenten doen. 
 Beantwoord de bijhorende vragen in je Learning Journal en probeer uit te leggen wat er gebeurt. 
