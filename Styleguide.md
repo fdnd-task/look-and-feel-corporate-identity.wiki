@@ -33,7 +33,7 @@ In de styleguide van FDND staat uitgelegd hoe de vormen en kleuren moeten worden
 
 Je begint met het in kaart brengen van alle onderdelen van de huisstijl en gemaakte websites. Het resultaat is een *interface inventory*, een verzameling van alle gemaakte interface elementen zoals typografie, images, media, buttons en andere formulier elementen.
  
- 1. Jullie gaan met de studenten die dezelfde opdracht hebben de onderdelen van de huisstijl verzamelen in het Figma document van de opdrachtgever (of maak een gedeeld Figma bestand aan als die er nog niet is).
+ 1. Jullie gaan met een groepje studenten die dezelfde opdracht hebben de onderdelen van de huisstijl verzamelen in het Figma document van de opdrachtgever (of maak een gedeeld Figma bestand aan als die er nog niet is).
  2. Kopieer de artboards van de [Interface Inventory template](https://www.figma.com/design/Tox75iooqru0EvV3iLbkHw/Interface-Inventory?node-id=0-1&node-type=canvas&t=sZLKnogq564gwWdl-0) naar jullie Figma document, in een nieuwe Page, genaamd “Interface inventory”.
  3. Verzamel per categorie van de interface inventory alle gemaakte en gebruikte stijlen:
  - Maak screenshots van alle onderdelen van de websites die jullie hebben gemaakt
@@ -91,8 +91,8 @@ Bepaal voor de basiselementen kleur, typografie en formulier elementen hoe die e
 
 ### Gedeelde Stylesheet maken
 
-Op basis van de styleguide gaan jullie een gezamenlijke stylesheet maken. 
-Jullie gaan als team één stylesheet maken met de basis elementen van de huisstijl zoals de kleuren, typografie en formulier elementen. Later deze sprint ga je die misschien uitbreiden met meer gedeelde elementen.
+Op basis van de styleguide ga je met een groepje studenten die dezelfde opdrachtgever hebben een gezamenlijke stylesheet maken. 
+Als groepje maak je één stylesheet met de basis elementen van de huisstijl zoals de kleuren, typografie en formulier elementen. Later deze sprint ga je die misschien uitbreiden met meer gedeelde elementen.
 Zo zorg je ervoor dat op verschillende websites de huisstijl consistent wordt toegepast.
 
 #### Samenwerking
