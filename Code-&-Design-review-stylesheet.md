@@ -16,7 +16,7 @@ _Herhaal onderstaande checklist voor twee groepen. Je voert deze code review uit
 
    - **Indeling van de stylesheet**: Is de structuur van de stylesheet logisch? Zijn secties goed ingedeeld (bijv. kleuren, typografie, knoppen) zodat ze eenvoudig terug te vinden zijn?
    
-   - **Consistente naamgeving**: Is de naamgeving consisitent? Kijk of er een consistente schrijfwijze is gekozen (zoals kebab-case voor CSS-variabelen of selectors, bijvoorbeeld `--font-size-large`).
+   - **Consistente naamgeving**: Is de naamgeving consistent? Kijk of er een consistente schrijfwijze is gekozen (zoals kebab-case voor CSS-variabelen of selectors, bijvoorbeeld `--font-size-large`).
    
    - **Naamgeving en begrijpelijkheid**: Is de naamgeving van variabelen en classes gemakkelijk te volgen? Hoe hebben jullie dit als team gedaan? Wat nemen jullie mee naar het eigen project? En wat kan het team dat jullie reviewen daar nog in verbeteren? Maak daar een issue voor aan.
 
