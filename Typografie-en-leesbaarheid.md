@@ -207,6 +207,19 @@ Maak je eigen _pixel font_ met de online tool https://config.aresluna.org
 Download het font als OTF font in een folder. Gebruik `@font-face` om het font te laden en gebruiken in CSS. Doe dit bijvoorbeeld op (een onderdeel van) je eigen I Love Web website. Let op: dit is niet het `woff2` format, maar het `opentype` format.
 -->
 
+### Opdracht gezamenlijke stylesheet vergelijken en typografie toepassen
+
+Bekijk en bespreek met de studenten die dezelfde opdrachtgever hebben, en een mentor, de gezamenlijke stylesheets. Vergelijk de CSS die de twee groepen hebben gemaakt.
+
+Pas daarna de stof uit de workshop van vandaag toe: 
+
+- Zijn de basisregels voor goede leesbare teksten op het web toegepast? Zo niet, maak dan een issue aan om dit later aan te passen. 
+- Zijn de tips voor leesbare typografie toegepast? 
+- Worden er externe fonts geladen? En wordt er gebruik gemaakt van de font-stack? 
+
+- Zie je iets interessants bij de andere groep? Maak dan ook een issue aan in de repo om hier later iets mee te doen. 
+
+
 ### Bronnen
 
 - [Web Fonts](https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text/Web_fonts)
@@ -270,18 +283,6 @@ Gebruik verschillende CSS units om ervoor te zorgen dat de regellengte van een z
 ## Typografie en leesbaarheid toepassen op de opdracht van de opdrachtgever
 
 Vandaag heb je geleerd over typografie, leesbaarheid, font-families en CSS units. Pas deze stof toe op de opdracht voor de opdrachtgever. 
-
-### Opdracht gezamenlijke stylesheet vergelijken en typografie toepassen
-
-Bekijk en bespreek met de studenten die dezelfde opdrachtgever hebben, en een mentor, de gezamenlijke stylesheets. Vergelijk de CSS die de twee groepen hebben gemaakt.
-
-Pas daarna de stof uit de workshop van vandaag toe: 
-
-- Zijn de basisregels voor goede leesbare teksten op het web toegepast? Zo niet, maak dan een issue aan om dit later aan te passen. 
-- Zijn de tips voor leesbare typografie toegepast? 
-- Worden er externe fonts geladen? En wordt er gebruik gemaakt van de font-stack? 
-
-- Zie je iets interessants bij de andere groep? Maak dan ook een issue aan in de repo om hier later iets mee te doen. 
 
 
 ### Opdracht typografie en leesbaarheid toepassen op jouw pagina's
