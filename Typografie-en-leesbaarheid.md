@@ -27,7 +27,7 @@ Tot slot ga je de stof toepassen op de gezamenlijke stylesheet en ga je aan de s
 
 Dit schrijft het designbureau IA.net. Een website bestaat niet alleen uit titels en de teksten, maar ook uitleg bij foto's, buttons, en bijvoorbeeld labels van formulier-elementen bevatten tekst. 
 
-In CSS bestaan veel *properties* om fonts goed vorm te geven, zoals `font-family`, `font-weight`, `font-stretch`, `font-variant`, `font-size`.
+In CSS bestaan veel *properties* om fonts goed vorm te geven, zoals `font-family`, `font-weight`, `font-stretch`, `font-variant`, `font-size`.  nb. font-stretch wordt [font-width](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-width)
 
 ```css
 body {
@@ -39,7 +39,6 @@ body {
     font-size: 16px;
 }
 ```
-nb. font-stretch wordt [font-width](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-width)
 
 Deze *properties* kan je ook met de font *shorthand* schrijven, dat ziet er zo uit: 
 ```css
