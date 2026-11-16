@@ -16,8 +16,9 @@ body {
 ### Aanpak
 
 Eerst ga je websites analyseren om te leren hoe websites typografie toepassen. 
-Daarna ga je zelf een font maken en in CSS gebruiken. 
-Tot slot ga je oefenen met verschillende CSS units. 
+<!-- Daarna ga je zelf een font maken en in CSS gebruiken. -->
+Daarna ga je oefenen met verschillende CSS units. 
+Tot slot ga je de stof toepassen op de gezamenlijke stylesheet en ga je aan de slag met de pagina's die je wil maken voor de opdrachtgever.  
 
 
 ## Typografie en CSS properties
@@ -121,12 +122,10 @@ Terwijl onze ogen over de tekst bewegen, maken onze ogen een reeks heen en weer 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/daaa1b71-e39e-4d7a-9363-b8a669fb0f2f" />   
 
 
-
 ### Fixaties 
 Tussen oogsprongen stoppen onze ogen voor een fractie van een seconde in wat een fixatie wordt genoemd. Tijdens deze korte pauze zien we een paar tekens duidelijk, terwijl de rest van de tekst vervaagt.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/05a90315-0148-43be-ada0-e1936fd456b7" />   
-
 
 
 ### Regelsprongen
@@ -199,12 +198,14 @@ body {
 
 Op deze manier kan je lettertypes gebruiken die niet standaard in een browser aanwezig zijn. 
 
+<!--
 ### Opdracht
 
 Voor deze opdracht ga je zelf een font maken en gebruiken in CSS.
 Maak je eigen _pixel font_ met de online tool https://config.aresluna.org
 
 Download het font als OTF font in een folder. Gebruik `@font-face` om het font te laden en gebruiken in CSS. Doe dit bijvoorbeeld op (een onderdeel van) je eigen I Love Web website. Let op: dit is niet het `woff2` format, maar het `opentype` format.
+-->
 
 ### Bronnen
 
@@ -250,6 +251,7 @@ Kopieer voor elk experiment deze HTML zodat je ze kan vergelijken:
 ```
 
 <!--De beroemde grafisch ontwerper Robert Bringhurst komt tot het uitgangspunt: een goede regellengte heeft 45–75 karakters, oftwel 10–12 woorden. -->
+
 Gebruik verschillende CSS units om ervoor te zorgen dat de regellengte van een zin op 10–12 woorden komt:
 
 - Behalve pixels zijn de *Absolute length units* niet geschikt voor het web, lukt het je toch om met `cm` of `mm` een regel van zo'n 10–12 woorden te maken? Hoeveel `px` is dat? 
@@ -263,9 +265,42 @@ Gebruik verschillende CSS units om ervoor te zorgen dat de regellengte van een z
 - [Em (typography) - Wikipedia](https://en.wikipedia.org/wiki/Em_(typography))
 
 
-<!--
-Tot slot ga je leren hoe je op basis van de regellengte een responsive layout kan ontwerpen en bouwen. 
 
+
+## Typografie en leesbaarheid toepassen op de opdracht van de opdrachtgever
+
+Vandaag heb je geleerd over typografie, leesbaarheid, font-families en CSS units. Pas deze stof toe op de opdracht voor de opdrachtgever. 
+
+### Opdracht gezamenlijke stylesheet vergelijken en typografie toepassen
+
+Bekijk en bespreek met de studenten die dezelfde opdrachtgever hebben, en een mentor, de gezamenlijke stylesheets. Vergelijk de CSS die de twee groepen hebben gemaakt.
+
+Pas daarna de stof uit de workshop van vandaag toe: 
+
+- Zijn de basisregels voor goede leesbare teksten op het web toegepast? Zo niet, maak dan een issue aan om dit later aan te passen. 
+- Zijn de tips voor leesbare typografie toegepast? 
+- Worden er externe fonts geladen? En wordt er gebruik gemaakt van de font-stack? 
+
+- Zie je iets interessants bij de andere groep? Maak dan ook een issue aan in de repo om hier later iets mee te doen. 
+
+
+### Opdracht typografie en leesbaarheid toepassen op jouw pagina's
+
+Je hebt geleerd wat de optimale regellengtes zijn voor leesbare teksten. Pas deze regels toe op de pagina's die je wil maken. Begin met de ontwerpen van de pagina's in Figma en maak een breakdown voor de layout die je wil maken en noteer 
+
+Bespreek je ontwerp met een mentor. 
+
+Ga daarna je ontwerp uitwerken in code: maak een issue aan met een goede naam, verzamel de ontwerpen en breakdown in het issue en koppel je commits. Als je hulp nodig hebt hoe je dit goed kan aanpakken, kijk dan nog eens bij de workshop [prototyping uit sprint 2](https://github.com/fdnd-task/the-client-website/wiki/prototyping), daar staat uitgelegd hoe je van een ontwerp een breakdown schets kan maken en hoe je daarna je prototype in HTML kan opzetten. 
+
+
+
+<!--
+
+### Advanced
+Zet je responsive ontwerp op 
+
+
+Tot slot ga je leren hoe je op basis van de regellengte een responsive layout kan ontwerpen en bouwen. 
 
 ## Responsive layout
 Responsive desing op bais van regellengt met EM
@@ -279,3 +314,5 @@ Je kan dan ook de responsive layout hierop baseren, met de regellengte als uitga
 
 Er zijn ook andere manieren om responsive layouts te maken. Op een component. In grid zonder media queries. En in pixels. Kan allemaal ...
 -->
+
+
