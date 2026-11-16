@@ -3,7 +3,7 @@
 In deze sprint *Look & Feel* leer je meer CSS technieken voor typografie.
 
 In Sprint 2 heb je de basisregels voor goede leesbare teksten op het web geleerd:
-De font size is minimaal `16px`, een goede regellengte is 10–12 woorden en niet langer dan `40em` en de regellafstand is `140%`.
+De font size is minimaal `16px`, een goede regellengte is 10–12 woorden en niet langer dan `40em` en de regelafstand is `140%`.
 
 ```css
 body {
