@@ -286,7 +286,7 @@ Pas daarna de stof uit de workshop van vandaag toe:
 
 ### Opdracht typografie en leesbaarheid toepassen op jouw pagina's
 
-Je hebt geleerd wat de optimale regellengtes zijn voor leesbare teksten. Pas deze regels toe op de pagina's die je wil maken. Begin met de ontwerpen van de pagina's in Figma en maak een breakdown voor de layout die je wil maken, noteer in de breakdown de breedte van de containers van de teksten. Welke CSS units wil je gebruiken voor de styling? 
+Je hebt geleerd wat de optimale regellengtes zijn voor leesbare teksten. Pas deze regels toe op de pagina's die je wil maken. Begin met de ontwerpen in Figma en maak een breakdown voor de layouts die je wil maken. Noteer in de breakdown de breedte van de containers waar de teksten in komen. Welke CSS units wil je gebruiken voor de styling? 
 
 Bespreek je ontwerp met een mentor. 
 
