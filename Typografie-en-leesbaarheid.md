@@ -34,7 +34,7 @@ body {
     font-family: 'Open Sans', Arial, sans-serif;
     line-height: 1.4;
     font-weight: normal; 
-    font-stretch: normal; /* dat wordt [font-width](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-width) */
+    font-stretch: normal; dat wordt [font-width](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-width)
     font-variant: small-caps;
     font-size: 16px;
 }
