@@ -286,11 +286,13 @@ Pas daarna de stof uit de workshop van vandaag toe:
 
 ### Opdracht typografie en leesbaarheid toepassen op jouw pagina's
 
-Je hebt geleerd wat de optimale regellengtes zijn voor leesbare teksten. Pas deze regels toe op de pagina's die je wil maken. Begin met de ontwerpen van de pagina's in Figma en maak een breakdown voor de layout die je wil maken en noteer 
+Je hebt geleerd wat de optimale regellengtes zijn voor leesbare teksten. Pas deze regels toe op de pagina's die je wil maken. Begin met de ontwerpen van de pagina's in Figma en maak een breakdown voor de layout die je wil maken, noteer in de breakdown de breedte van de containers van de teksten. Welke CSS units wil je gebruiken voor de styling? 
 
 Bespreek je ontwerp met een mentor. 
 
-Ga daarna je ontwerp uitwerken in code: maak een issue aan met een goede naam, verzamel de ontwerpen en breakdown in het issue en koppel je commits. Als je hulp nodig hebt hoe je dit goed kan aanpakken, kijk dan nog eens bij de workshop [prototyping uit sprint 2](https://github.com/fdnd-task/the-client-website/wiki/prototyping), daar staat uitgelegd hoe je van een ontwerp een breakdown schets kan maken en hoe je daarna je prototype in HTML kan opzetten. 
+Ga daarna je ontwerp uitwerken in code: maak een issue aan met een goede naam, verzamel de ontwerpen en breakdown in het issue en koppel je commits. 
+
+Als je hulp nodig hebt hoe je dit goed kan aanpakken, kijk dan nog eens bij de workshop [prototyping uit sprint 2](https://github.com/fdnd-task/the-client-website/wiki/prototyping), daar staat uitgelegd hoe je van een ontwerp een breakdown schets kan maken en hoe je daarna je prototype in HTML kan opzetten. 
 
 
 
