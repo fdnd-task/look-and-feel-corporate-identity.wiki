@@ -172,7 +172,7 @@ Het verschil tussen schreef (Serif) en schreef-loze (Sans-Serif) lettertypes:
 
 ### Monospace lettertypes
 
-`Monospace` letters zijn allemaal even breed. Voordeel hiervan is dat ze goed uitlijnen. Dit kan je daarom goed gebruiken voor het presenteren van getallen. (Voor getallen kun je ook `font-variant-numeric` gebruiken, als je lettertype dit ondersteunt.)
+`Monospace` letters zijn allemaal even breed. Voordeel hiervan is dat ze goed uitlijnen. Dit kan je daarom goed gebruiken voor het presenteren van getallen. (Voor getallen kun je ook [`font-variant-numeric`](https://codepen.io/editor/shooft/pen/01a1e3c5-f42c-7e14-b394-130ae403af91) gebruiken, als je lettertype dit ondersteunt.)
 
 Monospaced letters zijn allemaal even breed:
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/133c3333-f513-4a92-ade2-20d47ec8c1b6" />
