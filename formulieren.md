@@ -8,7 +8,7 @@ Eerst ga je onderzoeken wat HTML aan verschillende formulierelementen biedt, en 
 
 In de Code & Design Review van komende vrijdag gaan we kijken hoe je formulierelementen en styling daarvan hebt toegepast in de leertaak.
 
-## HTML voor formulierelementen (20 minuten)
+## HTML voor formulierelementen
 
 Zoals je in de HTML van de styleguide repository misschien al hebt gezien, zijn er verschillende invoervelden (`<input>` types) die je kunt gebruiken in je werk. Elk `type` attribuut verandert de werking van het invoerveld in verschillende browsers.
 
@@ -21,7 +21,7 @@ Onderzoek met je tafel aan de hand van de MDN bronnen hieronder welke verschille
 - [`<input>`: The HTML Input element @ MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input)
 
 
-## Formulierelementen stylen (30 minuten)
+## Formulierelementen stylen
 
 Voor het stylen van formulierelementen biedt CSS een hoop leuke extra's. Natuurlijk kun je kleuren, borders en bijvoorbeeld het lettertype van een formulierelement veranderen, maar in CSS zijn ook een aantal dingen specifiek voor formulierelementen beschikbaar. En die gaan we nu onderzoeken.
 
@@ -34,7 +34,7 @@ Op het whiteboard staan een aantal `<input>` types. Verdeel een aantal types eer
 - [CSS voor `<input>` elements @ MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#css)
 
 
-## De gedeelde stylesheet uitbreiden (30 minuten)
+## De gedeelde stylesheet uitbreiden
 
 De styleguide die je samen met je projectgroep hebt gemaakt, bevat een aantal standaard formulierelementen. Waarschijnlijk heb je een deel al gestyled, en een deel nog niet. We gaan nu een aantal elementen samen stylen, waardoor ook formulierelementen en de interactie daarbinnen de _look & feel_ van de opdrachtgever krijgen.
 
