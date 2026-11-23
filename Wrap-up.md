@@ -15,12 +15,16 @@ Schrijf op het whiteboard je naam, de opdracht, wat je donderdag wil laten zien 
 
 Doorloop de workshop uit Sprint 2 voor een goede voorbereiding: https://github.com/fdnd-task/the-client-website/blob/main/docs/sprint-review.md
 
+## Live link
+Maak via GitHub Pages een URL van je project en voeg deze ook toe aan de _About_ sectie van de repository.
+
+<img width="266" height="159" alt="image" src="https://github.com/user-attachments/assets/c40eef9b-4a72-42d0-b85b-23ba9528a493" />
 
 ## Readme
 
 Als je een sprint afsluit, zorg er dan voor dat je *repository* een nette Readme heeft. Dit kan je gebruiken tijdens de Sprint Review en daarna geef je de opdrachtgever de link naar je repo, zodat die na de Sprint Review kan lezen en zien wat je hebt gemaakt..
 
-Begin de Readme met een korte uitleg over de opdracht. Hier kan je ook schrijven waar je feedback op wil, welke feature wil je dat de opdrachtgever bekijkt? Maak via GitHub Pages een URL van je project en voeg deze ook toe aan de Readme.
+Begin de Readme met een korte uitleg over de opdracht. Hier kan je ook schrijven waar je feedback op wil, welke feature wil je dat de opdrachtgever bekijkt? 
 
 ### Beschrijving
 
