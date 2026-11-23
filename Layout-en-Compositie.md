@@ -23,7 +23,7 @@ Het Gestalt principe *grouping* bestaat uit een aantal "wetten", zoals
 Ons brein heeft de neiging om alles wat we zien te organiseren in groepen of samenhangende vormen - Bron: [labelvier.nl](https://labelvier.nl/blog/ontwerpprincipes-in-de-praktijk-de-gestalt-principes/):  
   
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/c0ba1d5d-9a90-4aa3-ad36-ec79473f9b59" />   
-
+  
 ### Bronnen
 [Ontwerpprincipes in de praktijk: de Gestalt-principes, bron Label vier](https://labelvier.nl/blog/ontwerpprincipes-in-de-praktijk-de-gestalt-principes/)
 
@@ -40,9 +40,8 @@ Na de presentaties ga je de drie wetten toepassen op jouw ontwerp.
 
 Law of Common Region: Elements tend to be perceived into groups if they are sharing an area with a clearly defined boundary:  
   
-<img width="640" alt="image" src="https://github.com/user-attachments/assets/1f349fb5-ab39-4eb9-a423-2347702f88d5" />
-
-
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/1f349fb5-ab39-4eb9-a423-2347702f88d5" />  
+  
 Bekijk eerst *Law of Common Region* van de website Laws of UX. Lees daarna het artikel *The Principle of Common Region: Containers Create Groupings*. Maak schetsen en aantekeningen bij het artikel. Maak daarna een goed en een fout voorbeeld met de huisstijl-elementen van de opdrachtgever in Figma.
 
 #### Bronnen
