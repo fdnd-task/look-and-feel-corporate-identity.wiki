@@ -20,7 +20,8 @@ Het Gestalt principe *grouping* bestaat uit een aantal "wetten", zoals
 - Law of Continuity, de wet van continuïteit. We zien losse figuren die naast elkaar in een lijn of bocht lopen als een geheel.
 - Law of Connectedness, de wet van de verbinding. We zien elementen die visueel verbonden zijn als een groep.
 
-Ons brein heeft de neiging om alles wat we zien te organiseren in groepen of samenhangende vormen - Bron: [labelvier.nl](https://labelvier.nl/blog/ontwerpprincipes-in-de-praktijk-de-gestalt-principes/):
+Ons brein heeft de neiging om alles wat we zien te organiseren in groepen of samenhangende vormen - Bron: [labelvier.nl](https://labelvier.nl/blog/ontwerpprincipes-in-de-praktijk-de-gestalt-principes/):  
+  
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/c0ba1d5d-9a90-4aa3-ad36-ec79473f9b59" />   
 
 ### Bronnen
@@ -37,7 +38,8 @@ Na de presentaties ga je de drie wetten toepassen op jouw ontwerp.
 
 ### Law of Common Region
 
-Law of Common Region: Elements tend to be perceived into groups if they are sharing an area with a clearly defined boundary:
+Law of Common Region: Elements tend to be perceived into groups if they are sharing an area with a clearly defined boundary:  
+  
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/1f349fb5-ab39-4eb9-a423-2347702f88d5" />
 
 
@@ -51,7 +53,8 @@ Bekijk eerst *Law of Common Region* van de website Laws of UX. Lees daarna het a
 
 ### Law of Proximity
 
-Law of Proximity: Objects that are near, or proximate to each other, tend to be grouped together:
+Law of Proximity: Objects that are near, or proximate to each other, tend to be grouped together:  
+  
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/9c7559fa-15a4-4068-b2c4-659d2b42ca4f" />
 
 
