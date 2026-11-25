@@ -199,7 +199,7 @@ body {
 Op deze manier kan je lettertypes gebruiken die niet standaard in een browser aanwezig zijn. 
 
 
-### Opdracht
+### Opdracht pixel font
 
 Voor deze opdracht ga je zelf een font maken en gebruiken in CSS.
 Maak je eigen _pixel font_ met de online tool https://config.aresluna.org
