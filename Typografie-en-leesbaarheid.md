@@ -199,12 +199,13 @@ body {
 Op deze manier kan je lettertypes gebruiken die niet standaard in een browser aanwezig zijn. 
 
 
-### Opdracht pixel font
+### 🛠️ Demo Pixel font
 
 Voor deze opdracht ga je zelf een font maken en gebruiken in CSS.
 Maak je eigen _pixel font_ met de online tool https://config.aresluna.org
+Download het font als OTF font in een folder. 
 
-Download het font als OTF font in een folder. Gebruik `@font-face` om het font te laden en gebruiken in CSS. Doe dit bijvoorbeeld op (een onderdeel van) je eigen I Love Web website. Let op: dit is niet het `woff2` format, maar het `opentype` format.
+Open je code editor en maak een blanco HTML pagina met de naam `pixel-font.html`, en sla deze op in jouw i-love-web repo. VGebruik `@font-face` om het font te laden en gebruiken in CSS. Let op: dit is niet het `woff2` format, maar het `opentype` format.
 
 
 ### Opdracht gezamenlijke stylesheet vergelijken en typografie toepassen
@@ -244,11 +245,11 @@ In oorsprong is het de breedte van de hoofdletter “M” van het lettertype.
 De EM is een 'relative unit', het is afhankelijk van het font, de font-size en de DPI settings. 
 Het wordt vaak gebruikt voor de `font-size` en regellengte, omdat je in verhouding tot het font de typografische waardes kan bepalen. 
 
-### Opdracht
+### 🛠️ Demo CSS Units
 
 Om te leren wat je zoal kan doen met al die verschillende CSS units ga je de lengte van een zin op verschillende manieren bouwen. 
 
-Open je code editor en maak een blanco HTML pagina `font.html`,  en sla deze op in jouw i-love-web repo. 
+Open je code editor en maak een blanco HTML pagina `css-units.html`, en sla deze op in jouw i-love-web repo. 
 Maak een leeg CSS file `font.css` en voeg het toe aan het HTML file. 
 
 Gebruik onderstaande HTML *snippet* voor de experimenten. 
